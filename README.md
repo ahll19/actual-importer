@@ -76,7 +76,7 @@ Only Docker is needed.
 ## Updating Actual
 
 The importer only works with the exact Actual version it was built for
-(currently `26.10.0`). So whenever you upgrade Actual, update the importer
+(currently `26.12.0`). So whenever you upgrade Actual, update the importer
 to the same version:
 
 1. On any computer with Docker, open a terminal in your copy of this repo.
@@ -85,7 +85,7 @@ to the same version:
    installed:
 
    ```bash
-   VERSION=26.11.0
+   VERSION=26.13.0
 
    docker run --rm \
      --user "$(id -u):$(id -g)" -e HOME=/tmp \
