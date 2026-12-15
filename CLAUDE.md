@@ -66,7 +66,7 @@ imports the exact same parsed batch (never re-parses), then syncs.
   makes re-uploading an overlapping export safe; changing it re-imports every
   row ever imported.
 - **`@actual-app/api` is pinned to exactly the Actual server version** (now
-  26.10.0). Never bump it on its own.
+  26.12.0). Never bump it on its own.
 - **Never log or print transaction data**: no transaction text, amounts or
   account numbers. One log line per preview/import with counts, Actual account
   names and duration. Keep `verbose: false` in `api.init()`; verbose mode
